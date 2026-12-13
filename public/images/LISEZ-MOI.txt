@@ -1,0 +1,3 @@
+Mettez ici les photos exportees de Figma :
+  youssef.jpg  nadia.jpg  omar.jpg
+Si une photo est absente, l'application affiche automatiquement les initiales.
